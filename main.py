@@ -4,3 +4,4 @@ width= float(input("Enter the width of the rectangle:"))
 Area= length * width 
 print(type(Area))
 print(f"The area of the rectangle is {Area}")
+
