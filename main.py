@@ -1,0 +1,6 @@
+print("Area of rectangle calculator")
+length= float(input("Enter the length of the rectangle:"))
+width= float(input("Enter the width of the rectangle:"))
+Area= length * width 
+print(type(Area))
+print(f"The area of the rectangle is {Area}")
